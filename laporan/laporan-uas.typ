@@ -845,4 +845,4 @@ delimiter ;
 
 Link repository: #link("https://github.com/yuvlian/pbd-prak")[https://github.com/yuvlian/pbd-prak]
 
-Link source code laporan ini: #link("https://github.com/yuvlian/pbd-prak/blob/main/laporan-uas.typ")[https://github.com/yuvlian/pbd-prak/blob/main/laporan-uas.typ]
+Link source code laporan ini: #link("https://github.com/yuvlian/pbd-prak/blob/main/laporan/laporan-uas.typ")[https://github.com/yuvlian/pbd-prak/blob/main/laporan/laporan-uas.typ]
