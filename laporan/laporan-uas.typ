@@ -620,7 +620,7 @@ delimiter ;
 ```
 ]
 
-= Stored Procedudre
+= Stored Procedure
 
 #block(breakable: false)[
 ```sql
